@@ -1,0 +1,30 @@
+name: twas_pipeline
+
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+
+dependencies:
+  # core
+  - python=3.10
+  - snakemake>=7.0
+  - wget
+  - unzip
+  - pandas
+  - numpy
+  - scipy
+  - bzip2
+  - graphviz
+
+  # R
+  - r-base=4.2
+  - r-devtools
+  - r-data.table
+  - r-optparse
+  - r-ggplot2
+  - r-cowplot
+  - r-ggrepel
+  - libcurl
+  - libxml2
+  - openssl
